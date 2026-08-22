@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>SOS Alert</title>
+    <link rel="stylesheet" href="../css/Cancellation-window.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header class="top-nav">
+            <button class="back-btn" onclick="cancelSOS()"><i class="fas fa-arrow-left"></i></button>
+            <h1 class="nav-title">SOS Alert</h1>
+            <button class="safety-tips-btn">
+                <i class="fas fa-shield-alt"></i> Safety Tips
+            </button>
+        </header>
+
+        <main class="content">
+            
+            <!-- Main Headers -->
+            <div class="text-section">
+                <h2 class="alert-title">SOS is being triggered!</h2>
+                <p class="alert-desc">Emergency services will be notified and your emergency contacts will be alerted.</p>
+            </div>
+
+            <!-- Glowing Countdown Timer -->
+            <div class="timer-container">
+                <svg class="progress-ring" width="240" height="240">
+                    <!-- Background circle track -->
+                    <circle class="progress-ring-track" stroke-width="12" fill="transparent" r="100" cx="120" cy="120"/>
+                    <!-- Animated countdown circle -->
+                    <circle class="progress-ring-circle" id="timerCircle" stroke-width="12" fill="transparent" r="100" cx="120" cy="120"/>
+                </svg>
+                <div class="timer-text">
+                    <span id="countdownNumber">3</span>
+                    <span class="timer-label">seconds</span>
+                </div>
+            </div>
+
+            <!-- Warning Text -->
+            <div class="warning-section">
+                <p class="warning-red" id="warningText">SOS will be triggered in 3 seconds.</p>
+                <p class="warning-sub">If this was an accident, you can cancel it.</p>
+            </div>
+
+            <!-- Swipe to Cancel Button -->
+            <div class="swipe-container" id="swipeContainer">
+                <div class="swipe-track">
+                    <div class="swipe-thumb" id="swipeThumb">
+                        <i class="fas fa-times"></i>
+                    </div>
+                    <div class="swipe-text" id="swipeText">
+                        <span class="main-txt">Cancel SOS</span>
+                        <span class="sub-txt">Swipe or tap to cancel</span>
+                    </div>
+                    <div class="swipe-arrows">
+                        <i class="fas fa-angle-double-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info Banner -->
+            <div class="info-banner">
+                <i class="fas fa-exclamation-circle banner-icon"></i>
+                <p>Your location will be shared with <strong>emergency services and contacts.</strong></p>
+            </div>
+
+            <!-- Footer Note -->
+            <div class="footer-note">
+                <i class="fas fa-lock"></i> Your safety is our priority
+            </div>
+
+        </main>
+    </div>
+
+    <script src="../js/Cancellation-window.js"></script>
+</body>
+</html>
